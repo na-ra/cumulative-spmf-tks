@@ -19,6 +19,27 @@
 *.tar.gz
 *.rar
 
+# The supplied SPMF jar is a required, version-controlled project dependency
+# (see section 4 of the project spec) and must not be excluded by the *.jar rule above.
+!/libs/spmf.jar
+!/gradle/wrapper/gradle-wrapper.jar
+
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Gradle
+.gradle/
+build/
+
+# Generated experiment output (per-experiment run directories). Keep the top-level
+# runs/ folder itself under version control via runs/.gitkeep, but never commit
+# generated run artifacts (cumulative databases, TKS outputs, metrics, logs).
+/runs/*
+!/runs/.gitkeep
+
+# IDE
+.idea/
+*.iml
+.vscode/
+out/

@@ -1,0 +1,14 @@
+Third-Party Notices
+===================
+
+SPMF (Sequential Pattern Mining Framework)
+------------------------------------------
+This project depends on the SPMF library distributed as libs/spmf.jar.
+
+  Website: https://www.philippe-fournier-viger.com/spmf/
+  License: GNU General Public License v3 (GPL-3.0)
+  Copyright: Philippe Fournier-Viger and contributors
+
+The SPMF JAR is used as provided. This application does not modify the TKS
+algorithm implementation inside the JAR. Preserve all copyright and license
+notices contained in libs/spmf.jar when redistributing.
